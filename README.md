@@ -11,4 +11,6 @@ Various options:
 - Download a built binary from other pages like [this](https://www.arnoldtrembley.com/GnuCOBOL.htm)
 
 
+## Compiling programs
 
+- COBOL has a weird and really strict, column-based indentation. In GnuCOBOL this can be disabled with the `-free` flag.
