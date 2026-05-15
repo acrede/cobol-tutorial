@@ -6,6 +6,8 @@
         "type": "shell",
         "command": "cobc",
         "args": [
+          "-free",
+          "-std=cobol85",
           "-x",
           "${file}",
           "-o",
