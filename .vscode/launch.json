@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run COBOL Program",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/hello.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "Run COBOL"
+    }
+  ]
+}
