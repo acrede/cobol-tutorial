@@ -1,0 +1,25 @@
+IDENTIFICATION DIVISION.
+PROGRAM-ID. SumOfIntegers.
+
+DATA DIVISION.
+WORKING-STORAGE SECTION.
+01 n     PIC 9(9) COMP.
+01 i     PIC 9(9) COMP.
+01 s     PIC 9(9) COMP VALUE 0.
+
+
+PROCEDURE DIVISION.
+
+    DISPLAY "Enter a positive integer"
+    ACCEPT n
+
+    MOVE 0 TO s
+
+    PERFORM VARYING i FROM 1 BY 1 UNTIL i > n
+        ADD i TO s
+    END-PERFORM
+
+    DISPLAY "The sum is "
+    DISPLAY s
+
+    STOP RUN.
